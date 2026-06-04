@@ -1,36 +1,129 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 SalesPilot CRM (HyperSell CRM)
 
-## Getting Started
+SalesPilot CRM is an enterprise-grade AI-powered Real Estate Sales Operating System designed for developers, brokers, and high-performance sales teams.
 
-First, run the development server:
+The platform streamlines the complete sales lifecycle, from lead acquisition and qualification to inventory management, site visit scheduling, automated communication campaigns, and deal closure.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Key Features
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### AI-Powered Lead Intelligence
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+* AI Lead Scoring
+* Lead Enrichment
+* Smart Lead Assignment
+* Predictive Conversion Analysis
 
-## Learn More
+### Property & Inventory Management
 
-To learn more about Next.js, take a look at the following resources:
+* Multi-Project Support
+* Tower & Unit Management
+* Availability Tracking
+* Pricing Management
+* Cost Sheet Generation
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Communication Automation
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+* Email Campaigns
+* WhatsApp Messaging
+* SMS Notifications
+* AI Voice Agents
+* Automated Follow-ups
 
-## Deploy on Vercel
+### Real-Time Sales Operations
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+* Revenue Command Center
+* Live KPI Monitoring
+* Sales Pipeline Visualization
+* Activity Tracking
+* Performance Analytics
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### AI Brochure Processing
+
+* PDF Brochure Upload
+* Automatic Property Extraction
+* Gemini AI Integration
+* Amenity & Pricing Detection
+
+---
+
+## Tech Stack
+
+### Frontend
+
+* Next.js 16
+* React 19
+* TypeScript
+* Tailwind CSS v4
+
+### Backend
+
+* Next.js API Routes
+* Firebase Admin SDK
+
+### Database
+
+* Firebase Firestore
+* JSON Data Store
+
+### AI Services
+
+* Google Gemini
+* OpenRouter / OpenAI
+
+### Communication
+
+* Twilio
+* Resend
+* Bolna Voice AI
+
+---
+
+## Architecture
+
+Lead Sources
+→ AI Processing
+→ Lead Management
+→ Sales Pipeline
+→ Communication Engine
+→ Site Visits
+→ Deal Closure
+
+---
+
+## Business Modules
+
+* Revenue Command Center
+* Lead Management
+* Inventory Management
+* Campaign Automation
+* Communication Center
+* Calendar & Scheduling
+* Reporting & Analytics
+* Notification System
+* Admin Dashboard
+
+---
+
+## Future Enhancements
+
+* Predictive Sales Forecasting
+* AI Sales Assistant
+* Mobile Application
+* Advanced Analytics
+* Multi-Tenant SaaS Architecture
+* CRM Marketplace Integrations
+
+---
+
+## Learning Outcomes
+
+* Enterprise Application Architecture
+* AI Integration
+* CRM Design Patterns
+* Real-Time Systems
+* Next.js Development
+* Firebase Ecosystem
+* Voice AI Automation
+* API Design & Integration
